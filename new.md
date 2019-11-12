@@ -4,7 +4,10 @@
 
 This command was the first reason for ue4tools to ever exist.
 
-## project
+## `gui`
+This command will open the editor without an Unreal project (useful for creating new projects).  
+All the remaining arguments will be passed to the Editor.
+## `project`
 This command can:
 - Create an UE4 Project from the cli only, CPP or Blueprint
 - Add any Content pack by default.
@@ -13,7 +16,7 @@ This command can:
 ue new project "MyGame"
 ```
 
-## module
+## `module`
 
 This command can:
 - Add module to an existing project.

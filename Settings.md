@@ -1,3 +1,5 @@
+> In the documentation it's assumed that you have aliased ue4tools to ue
+
 ## Settings file (.uetoools)
 A simple json file with a few options.  
 Local `.uetools` overides global values.  
