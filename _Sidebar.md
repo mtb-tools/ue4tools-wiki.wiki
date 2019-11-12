@@ -3,6 +3,10 @@
 * [[Settings]]
 * Commands
   * [[new]]
-  * [[set]]
-  * [[build]]
   * [[run]]
+  * [[generate]]
+  * [[build]]
+  * [[clean]]
+  * [[test]]
+  * [[package]]
+  * [[set]]
