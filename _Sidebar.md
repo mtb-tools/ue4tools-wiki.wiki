@@ -3,3 +3,6 @@
 * [[Settings]]
 * Commands
   * [[new]]
+  * [[set]]
+  * [[build]]
+  * [[run]]

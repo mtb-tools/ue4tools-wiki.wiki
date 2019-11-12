@@ -9,3 +9,9 @@ Here is the default one:
     "default_build" : "Development Editor"
 }
 ```
+
+Any settings can be directly set from the command line using the [[set]] command:
+
+```bash
+ue set root "/path/to/UEEngine"
+```
